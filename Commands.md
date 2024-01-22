@@ -24,6 +24,8 @@ yarn playwright:skipbuild
 
 ### Debugging
 
+By default, the playwright tests run very quickly in headless mode. The `--debug` flag slows things down: it gives you a debugger so that you can control how the tests advance from step to step, and runs it in a regular Chrome window so that you can see what's happening.
+
 ```
 yarn playwright:skipbuild --debug
 ```
